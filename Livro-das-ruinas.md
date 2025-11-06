@@ -194,4 +194,8 @@ e sua sombra o observa com devoção.
 ---
 ### X —  Ethe’rash(Vermelho, cinza e preto)*
 
+<img width="777" height="1600" alt="image" src="https://github.com/user-attachments/assets/31b74f5d-e5b4-49e5-bda4-2fd769466cfc" />
+<img width="736" height="917" alt="image" src="https://github.com/user-attachments/assets/e3cd4c27-a723-47d2-89e1-b41648559f81" />
+<img width="992" height="1200" alt="image" src="https://github.com/user-attachments/assets/bd86a628-25b3-4452-85f9-e70f0b1724aa" />
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/cee7527e-5974-4d47-ba12-79411fc57712" />
 
