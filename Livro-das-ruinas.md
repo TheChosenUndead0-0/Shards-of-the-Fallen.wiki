@@ -1,4 +1,6 @@
 ### 0 — Lyra *(branca e azul claro)*
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/71b62742-7870-4dc1-b309-a38a969dc831" />
+<img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/b0775e0e-c850-4d1c-8b4c-e42a620e912c" />
 
 ### I — O PASTOR CEGO *(Branco e Dourado)*
 
