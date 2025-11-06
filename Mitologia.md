@@ -87,8 +87,8 @@ Com o tempo, o mundo esqueceu os Oito.
 Mas os Arautos permaneceram —  
 vivos, adormecidos, ou espalhados como doenças espirituais.
 
-E, nas ruínas do nono ciclo,  
-um homem nasceu com olhos cinzentos e sangue vermelho como cinza.  
+E, nas ruínas de um reino,  
+um homem se torna um arauto.  
 A carne o reconheceu.  
 As correntes estremeceram.  
 O Guerreiro Carmesim ergueu sua espada —  
