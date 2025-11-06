@@ -101,8 +101,8 @@ Sua coroa é um coração pulsante,
 e seu rugido desperta batalhas esquecidas.
 
 > “O sangue que derramo é a prova de que ainda sinto fome.”
-<img width="1181" height="1771" alt="image" src="https://github.com/user-attachments/assets/35552410-e439-4cad-8dee-3568134ba831" />
-<img width="828" height="1177" alt="image" src="https://github.com/user-attachments/assets/952b1eb7-6cd1-40ec-b3ec-05b317703ee6" />
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/51426993-c8cf-4879-b16c-28dc619b7084" />
+<img width="735" height="1061" alt="image" src="https://github.com/user-attachments/assets/f1c48223-3c55-4b71-bdc7-3a2699ce4cf7" />
 <img width="905" height="1200" alt="image" src="https://github.com/user-attachments/assets/71b91704-bcfe-4027-bafd-92cc94bad569" />
 
 
