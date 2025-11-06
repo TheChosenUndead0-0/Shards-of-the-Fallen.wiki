@@ -1,5 +1,5 @@
 ## Mapa
-<img width="1024" height="535" alt="image" src="https://github.com/user-attachments/assets/91f73ed3-0fd9-4a59-bc64-39f54fcf856e" />
+<img width="1889" height="861" alt="image" src="https://github.com/user-attachments/assets/20efcc5e-4b1d-45d5-8864-d38d239cdf0d" />
 
 ## Cidades inspiração
 
