@@ -80,7 +80,7 @@ mas a sabedoria é sal e afogamento.
 
 <img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/49231b8b-5ea9-49f9-bcbf-c27272ca6efc" />
 <img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/e1c50cb4-b68c-4306-a5a9-4e957014aea8" />
-<img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/c3a665f4-7a61-45c8-91ca-8ddfad9c049e" />
+
 
 
 ---
