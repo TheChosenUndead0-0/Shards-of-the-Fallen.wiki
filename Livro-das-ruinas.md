@@ -61,6 +61,12 @@ um coral de vozes e carne fundida que louvava Ethe’rash.
 
 > “A fé é a forma mais lenta de apodrecimento.”
 
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/7e1fe4f4-8b38-4c09-a8cc-cee7e27926fc" />
+<img width="736" height="920" alt="image" src="https://github.com/user-attachments/assets/a159204f-1893-47af-80e0-cf385f22d5d1" />
+<img width="1200" height="1463" alt="image" src="https://github.com/user-attachments/assets/370c0417-73bf-4653-a1db-d7805039cdaa" />
+<img width="736" height="902" alt="image" src="https://github.com/user-attachments/assets/b86e3720-fdae-42c2-8cd7-e096d8f1e145" />
+
+
 ---
 
 ### II — O LEVIATÃ ABISSAL *(Azul profundo e preto esverdeado)*
@@ -71,6 +77,11 @@ Ele sussurra nas correntes, prometendo sabedoria,
 mas a sabedoria é sal e afogamento.
 
 > “O Leviatã não nada — o mar se curva em obediência.”
+
+<img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/49231b8b-5ea9-49f9-bcbf-c27272ca6efc" />
+<img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/e1c50cb4-b68c-4306-a5a9-4e957014aea8" />
+<img width="736" height="1104" alt="image" src="https://github.com/user-attachments/assets/c3a665f4-7a61-45c8-91ca-8ddfad9c049e" />
+
 
 ---
 
@@ -95,13 +106,21 @@ Seu brilho cega, sua presença dissolve carne em ouro líquido.
 
 ---
 
-### V — O ENGENHEIRO DE OSSOS *(Violeta e prata oxidada)*
+### V — O VERME INFINITO (Vermelho terroso e preto profundo)
 
-Metade máquina, metade pecado.  
-Constrói torres de nervos e metal,  
-estruturas vivas que cantam em dor e servidão.
+O que rasteja por baixo de todas as eras.
+Seu corpo é a espinha dorsal do mundo —
+e cada montanha é uma vértebra esquecida.
+Quando se move, os continentes tremem,
+e os sonhos dos vivos se contorcem em agonia.
 
-> “A criação perfeita é aquela que implora para morrer.”
+Chamam-no de “O Verme que Sonha o Abismo”,
+pois enquanto dorme, o tempo se dobra ao seu redor.
+De suas feridas nascem rios, de sua fome — o renascimento.
+
+“Nada nasce sem que ele mastigue o silêncio primeiro.”
+<img width="1170" height="780" alt="image" src="https://github.com/user-attachments/assets/5bd1a57e-00cb-404c-bae6-88603feb8c04" />
+<img width="480" height="360" alt="image" src="https://github.com/user-attachments/assets/52f6c315-cb12-4319-8a51-ae7769176173" />
 
 ---
 
@@ -112,6 +131,9 @@ Uma balança viva que pesa as almas —
 cada desequilíbrio causa terremotos no firmamento.
 
 > “O silêncio é o veredito final.”
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/a5b9396b-daed-4cc7-ac77-e168f650764b" />
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/afbc35e3-b386-4a1a-b31a-bf14049242eb" />
+<img width="736" height="981" alt="image" src="https://github.com/user-attachments/assets/e5ae853b-bbdf-43dd-8213-70d5c3c4d1ae" />
 
 ---
 
@@ -123,6 +145,10 @@ Sua coroa é um coração pulsante,
 e seu rugido desperta batalhas esquecidas.
 
 > “O sangue que derramo é a prova de que ainda sinto fome.”
+<img width="1181" height="1771" alt="image" src="https://github.com/user-attachments/assets/35552410-e439-4cad-8dee-3568134ba831" />
+<img width="828" height="1177" alt="image" src="https://github.com/user-attachments/assets/952b1eb7-6cd1-40ec-b3ec-05b317703ee6" />
+<img width="905" height="1200" alt="image" src="https://github.com/user-attachments/assets/71b91704-bcfe-4027-bafd-92cc94bad569" />
+
 
 ---
 
@@ -134,6 +160,11 @@ Em seu choro ecoam todos os outros.
 Sua presença distorce o tempo — e o medo.
 
 > “O sonho recorda até o que o universo quis esquecer.”
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/c2a9d205-8561-4f8b-9711-c49e9f2ddf4b" />
+<img width="640" height="904" alt="image" src="https://github.com/user-attachments/assets/4cc67b06-7a99-4a8a-acd0-ed3700970830" />
+<img width="560" height="960" alt="image" src="https://github.com/user-attachments/assets/00b8e5ba-f173-42c6-b99e-ccf428cd0579" />
+
+
 
 ---
 
@@ -149,6 +180,11 @@ e sua sombra o observa com devoção.
 
 > “O guerreiro não libertará um deus.  
 > Libertará o Criador — deformado, faminto, e consciente.”
+
+<img width="735" height="740" alt="image" src="https://github.com/user-attachments/assets/c8e405a9-311d-4514-ab63-ebc8c6ad8a46" />
+<img width="896" height="504" alt="image" src="https://github.com/user-attachments/assets/44b20a78-ac71-4153-ac81-e60e49c4e102" />
+<img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/a9bcd9aa-a5cb-4142-ba63-941443cacc94" />
+
 
 ---
 
