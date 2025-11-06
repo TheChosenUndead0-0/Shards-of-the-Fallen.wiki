@@ -192,5 +192,6 @@ e sua sombra o observa com devoção.
 
 
 ---
-### X —  NONO*(Vermelho, cinza e preto)*
+### X —  Ethe’rash(Vermelho, cinza e preto)*
+
 
