@@ -1,4 +1,4 @@
-⚔️ I — O CÂNTICO DO NONUS: A PRISÃO DO FIM
+### ⚔️ I — O CÂNTICO DO NONUS: A PRISÃO DO FIM
 
 Diz-se que no princípio havia o Uno —
 uma entidade perfeita, indivisível e insondável.
@@ -29,7 +29,7 @@ cada um dos Oito moldou uma centelha de seu poder
 em um corpo de carne —
 e assim nasceram os Arautos.
 
-🜏 II — O CÓDICE DOS NOVE ARAUTOS
+### 🜏 II — O CÓDICE DOS NOVE ARAUTOS
 
 “Nem anjos, nem demônios.
 São ecos do Criador deformado,
@@ -49,7 +49,7 @@ Eles não desejam libertar o Fim,
 pois não o conhecem —
 mas sua própria existência o anuncia.
 
-🩸 III — O LIVRO DA CARNE E CINZA
+### 🩸 III — O LIVRO DA CARNE E CINZA
 
 “E os Deuses moldaram corpos,
 mas esqueceram que até a carne tem vontade.”
