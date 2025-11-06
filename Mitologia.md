@@ -1,98 +1,100 @@
-# 📜 Carne e cinza
+⚔️ I — O CÂNTICO DO NONUS: A PRISÃO DO FIM
 
-> “Antes da luz, havia o som.  
-> Antes do som, havia o nome.  
-> E antes do nome — o esquecimento.”  
-> — *Fragmento 0, “O Som Que Criou a Carne”*
+Diz-se que no princípio havia o Uno —
+uma entidade perfeita, indivisível e insondável.
+Mas a perfeição não suporta o peso de existir,
+e o Uno se partiu em nove fragmentos.
 
----
+Oito tornaram-se os Deuses do Abismo,
+forças primordiais de caos, criação e transformação.
+O nono, porém, rejeitou o próprio existir.
 
-## ⚔️ I — O CÂNTICO DO NONUS: A PRISÃO DA LUZ NEGRA
+Chamaram-no de Ethe’rash,
+O Prelúdio do Fim,
+aquele que desejava apagar toda forma,
+toda luz, toda sombra — até a si mesmo.
 
-Diz-se que no princípio havia o **Uno** —  
-uma entidade perfeita, indivisível e insondável.  
-Mas a perfeição não suporta o peso de existir,  
-e o Uno se partiu em **nove fragmentos**.
+Sua presença queimava o mundo,
+pois onde Ele passava, o caos se retraía,
+e até o Abismo temia cessar.
 
-Oito tornaram-se os **Deuses do Abismo**,  
-forças de caos, criação e loucura.  
-O nono, porém, **não enlouqueceu**.  
-Chamaram-no de **Ethe’rash, A Luz Negra**,  
-aquela que lembrava o que o Uno foi antes da ruína.
+Temendo o silêncio eterno,
+os Oito traíram o Nono,
+e, com medo e poder, o aprisionaram nas Correntes do Silêncio,
+uma prisão tecida da própria realidade,
+para conter o vazio consciente.
 
-Ela buscou reunir os fragmentos e restaurar a mente perdida do Criador.  
-Mas sua presença queimava os próprios deuses,  
-pois onde Ela andava, o caos se retraía.
+Para preservar o equilíbrio,
+cada um dos Oito moldou uma centelha de seu poder
+em um corpo de carne —
+e assim nasceram os Arautos.
 
-Temendo que o equilíbrio retornasse,  
-os **Oito traíram o Nono** —  
-e, com medo e poder, **a aprisionaram nas Correntes do Silêncio**,  
-uma prisão feita da própria realidade.
+🜏 II — O CÓDICE DOS NOVE ARAUTOS
 
-Para guardar o selo, os Oito criaram um corpo —  
-um **Arauto entre a carne e o divino**,  
-capaz de existir entre os mundos.
+“Nem anjos, nem demônios.
+São ecos do Criador deformado,
+condenados a existir entre o existir e o fim.”
 
-O Arauto seria a espada e a chave,  
-o guardião da prisão e o eco do poder que ela continha.  
-Mas o corpo não era perfeito.  
-Corrompido pela essência da Luz Negra,  
-cada reencarnação se tornaria mais monstruosa,  
-mais distante da forma humana,  
-até restar apenas o reflexo puro da ruína.
+Os Arautos não compreendem a si mesmos.
+Carregam em suas almas o poder de deuses,
+mas em corpos frágeis e mortais.
 
----
+Não foram feitos para amar, criar ou destruir —
+apenas para conter.
+Mas a carne é falha,
+e o poder, incontido, os deforma.
 
-## 🜏 II — O CÓDICE DOS NOVE ARAUTOS
+Cada um é um reflexo imperfeito do deus que o moldou
+Eles não desejam libertar o Fim,
+pois não o conhecem —
+mas sua própria existência o anuncia.
 
-> “Nem anjos, nem demônios.  
-> São ecos do Criador deformado,  
-> condenados a existir entre o existir e o fim.”
+🩸 III — O LIVRO DA CARNE E CINZA
 
----
+“E os Deuses moldaram corpos,
+mas esqueceram que até a carne tem vontade.”
 
-## 🩸 III — O LIVRO DA CARNE E CINZA
+Quando os Oito selaram Ethe’rash,
+temeram que o selo se rompesse por negligência.
+Por isso, moldaram guardiões vivos:
+seres que existissem entre os mundos,
+e vigiassem o limite entre o ser e o não-ser.
 
-> “E os Deuses moldaram corpos,  
-> mas esqueceram que até a carne tem vontade.”
+Mas a carne sonhou.
+E no sonho, lembrou-se do poder.
 
-Quando os Oito selaram Ethe’rash, temeram que o selo enfraquecesse.  
-Decidiram, então, criar guardiões vivos.  
-Forjaram a carne com o barro das estrelas mortas,  
-e sopraram nela fragmentos de sua própria essência.
+Cada Arauto nasceu de um erro divino —
+uma tentativa falha de conter o fim.
+E o que deveria ser a salvação,
+tornou-se a maldição do próprio mundo.
 
-Mas a carne não compreendeu.  
-Ela sonhou.  
-E, ao sonhar, recordou a forma original do Uno.
+“A carne sonha com o seu deus.
+E o sonho é a semente da ruína.”
 
-Cada Arauto nasceu de uma falha nesse processo:
+Os séculos passaram,
+e os nomes dos Deuses se perderam.
+Mas os Arautos permaneceram —
+imortais em essência,
+carregando consigo o caos.
 
-- Um sopro divino mal contido,  
-- Um corpo que desejava existir por si só,  
-- Um instinto de retornar à origem.
+E então, das ruínas de um reino consumido pela guerra,
+ergueu-se o Cavaleiro Carmesim —
+um Arauto que não nasceu dos Oito,
+mas do silêncio do Nono.
 
-Quando as primeiras criações começaram a gritar,  
-os Oito perceberam o erro —  
-mas já era tarde.
+Sua espada não foi forjada por mãos mortais,
+mas rasgada do ar,
+quando o tecido da realidade se rompeu diante de seu grito.
+Ela não corta metal, carne ou alma —
+ela corta a própria existência.
 
-Os corpos não morreram.  
-Eles renasceram em diferentes eras,  
-procurando o chamado da Luz Negra,  
-o eco do Nono, que pulsa sob o tecido da realidade.
+E assim fala a Profecia do Fim:
 
-> “A carne sonha com o seu deus.  
-> E o sonho é a semente da ruína.”
+“Quando o Carmesim erguer sua espada,
+o mundo se curvará e o tempo se desfará.
+Pois cada golpe abrirá uma fenda,
+e por ela o Fim olhará.”
 
-Com o tempo, o mundo esqueceu os Oito.  
-Mas os Arautos permaneceram —  
-vivos, adormecidos, ou espalhados como doenças espirituais.
-
-E, nas ruínas de um reino,  
-um homem se torna um arauto.  
-A carne o reconheceu.  
-As correntes estremeceram.  
-O Guerreiro Carmesim ergueu sua espada —  
-e a realidade se curvou para recebê-lo.
-
-> “Quando a carne fala, o universo escuta.  
-> E quando a carne grita — o universo sangra.”
+“Ethe’rash não será liberto —
+pois Ele nunca partiu.
+O Fim não dorme, apenas espera.”
