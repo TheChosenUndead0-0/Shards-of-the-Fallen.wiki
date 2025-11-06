@@ -1,4 +1,4 @@
-#
+### 0 — Lyra *(branca e azul claro)*
 
 ### I — O PASTOR CEGO *(Branco e Dourado)*
 
