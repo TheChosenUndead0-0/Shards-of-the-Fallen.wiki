@@ -11,16 +11,16 @@ Nos últimos dias do Reino de Aedryn, a guerra civil consumia tudo.
 Durante o cerco final, uma prece profana foi entoada pelos inimigos,  
 e o campo de batalha foi coberto por um clarão vermelho.  
 Kael e seus companheiros foram **sacrificados** para uma entidade esquecida —  
-**Ethe’rash**, o Criador Silenciado.
+**Ethe’rash**, o Prelúdio do Fim.
 
 Quando despertou, Kael estava em outro plano.  
 O céu era negro, o chão, coberto de ruínas antigas.  
 Milhares de gritos ecoavam ao longe.  
-E então, do breu, surgiu **Ethe’rash** — o Deus da Criação e Corrupção.  
+E então, do breu, surgiu **Ethe’rash** — o Prelúdio do Fim.  
 
 Ele lhe fez uma proposta:  
 > “Traga-me as Oito Chaves e eu te darei o poder de reviver teu reino.  
-> Recuse... e tudo o que ama se apagará da existência.”
+> Recuse... e morra sem nada”
 
 Kael aceitou o pacto.  
 Sua carne foi marcada por veias carmesins,  
@@ -52,24 +52,14 @@ Lyra não era uma alma perdida —
 ela era **parte da própria consciência de Ethe’rash**, enviada para guiá-lo e, aos poucos, quebrar sua vontade.  
 
 Mas o inesperado aconteceu.  
-Lyra começou a sentir — medo, compaixão, amor.  
+Lyra começou a sentir — medo, compaixão.  
 No fim, ela trai o deus que a criou e **se sacrifica** para impedir que Ethe’rash possua Kael por completo.
 
 > “Mesmo que o vazio nos reclame,  
-> eu ainda quero ver o nascer de um novo sol contigo.”
+> eu ainda quero ver o nascer de um novo sol.”
 
 ---
 
-## 📜 O Livro dos Ecos
-
-Antes da primeira aurora, havia apenas **Ethe’rash**, o Sopro do Vazio.  
-Dele nasceram os **Nove Ecos** — fragmentos de sua própria divindade, que se recusaram a morrer.  
-Temendo o Criador, os Ecos o traíram e o selaram, cada um forjando um **Arauto** para guardar uma das **Oito Chaves do Esquecimento**.  
-
-A destruição dos Arautos não liberta a luz —  
-mas **desfaz as correntes** que mantêm o Deus preso.
-
----
 
 | Eco | Nome | Domínio | Personalidade | Arauto |
 |------|-------|----------|----------------|----------|
