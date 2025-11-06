@@ -93,6 +93,9 @@ e transforma seus corpos em árvores de ossos.
 O chão treme com coros de raízes famintas.
 
 > “Onde há vida demais, a morte floresce.”
+<img width="1124" height="1600" alt="image" src="https://github.com/user-attachments/assets/d86f3927-9636-4393-b99c-d646013a11bd" />
+<img width="736" height="1308" alt="image" src="https://github.com/user-attachments/assets/044868e5-80cb-4401-8d9d-143187792430" />
+
 
 ---
 
@@ -103,6 +106,8 @@ Agora é uma esfera viva de luz podre.
 Seu brilho cega, sua presença dissolve carne em ouro líquido.
 
 > “A luz que tudo vê é a primeira a odiar o que vê.”
+<img width="736" height="977" alt="image" src="https://github.com/user-attachments/assets/bd1fb62d-0829-4582-9dad-7067d6480360" />
+<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/0e8716b8-dcc8-4845-9685-f717796b57ed" />
 
 ---
 
@@ -187,4 +192,5 @@ e sua sombra o observa com devoção.
 
 
 ---
+### X —  NONO*(Vermelho, cinza e preto)*
 
